@@ -1,9 +1,15 @@
 Welcome to the legion-del-mal wiki!
 
 
-<iframe src="https://docs.google.com/document/d/1mHhOhvvrz7xgUPyn5VWCNuKgew5MRRGZp761B9prPqs/pub?embedded=true"></iframe>
+<div class="panel panel-success">
+**Do's**
+{: .panel-heading}
+<div class="panel-body">
 
+THINGS TO DO
 
+</div>
+</div>
 <details>
   <summary markdown="span">This is the summary text, click me to expand</summary>
 
