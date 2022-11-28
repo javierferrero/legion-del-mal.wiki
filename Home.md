@@ -1,15 +1,11 @@
+{::options parse_block_html="true" /}
 Welcome to the legion-del-mal wiki!
 
+Something in **markdown**.
 
-<div class="panel panel-success">
-**Do's**
-{: .panel-heading}
-<div class="panel-body">
+<p>Then an HTML tag with crazy **markup** _all over_ the place!</p>
 
-THINGS TO DO
 
-</div>
-</div>
 <details>
   <summary markdown="span">This is the summary text, click me to expand</summary>
 
