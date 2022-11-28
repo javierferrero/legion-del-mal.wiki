@@ -1,4 +1,4 @@
-{::options parse_block_html="true" /}
+
 Welcome to the legion-del-mal wiki!
 
 Something in **markdown**.
